@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "GaliPet",
+    "slug": "galipet_mvp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.galipet.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "GaliPet utilise votre localisation pour afficher les professionnels à proximité."
+      }
+    },
+    "android": {
+      "package": "com.galipet.app",
+      "adaptiveIcon": { "backgroundColor": "#ffffff" },
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    }
+  }
+}
